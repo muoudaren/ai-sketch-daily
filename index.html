@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI 速写：每天用一杯咖啡的时间，看懂 AI 圈的新模型、新政策与行业大事。手绘日报风格，每条资讯不超过 100 字速览。">
+  <meta name="theme-color" content="#f3ecdd">
+  <title>AI 速写 · 每日 AI 资讯手账</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23211d17'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-weight='900' font-size='32' fill='%23f4c95d'%3EAI%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- 手绘背景涂鸦 -->
+  <svg class="bg-art" viewBox="0 0 1440 960" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+    <g opacity=".6">
+      <circle cx="1342" cy="176" r="62" fill="#f4c95d"/>
+      <path d="M34 772c50-44 96 30 148-8s86 16 122-6" fill="none" stroke="#3158c9" stroke-width="14" stroke-linecap="round" opacity=".35"/>
+      <path d="M1180 770c46-26 80 18 132-8s70 4 104-16" fill="none" stroke="#d94a2b" stroke-width="12" stroke-linecap="round" opacity=".3"/>
+      <circle cx="130" cy="440" r="86" fill="#dfe7ff" opacity=".75"/>
+      <path d="M1204 600c34-60 108-54 124 8 30 4 42 38 26 62h-170c-22-26-8-62 20-70z" fill="#d7eadf" opacity=".85"/>
+    </g>
+    <g fill="none" stroke="#211d17" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".17">
+      <g transform="translate(40 250) rotate(-8)">
+        <rect x="0" y="0" width="96" height="82" rx="16"/>
+        <path d="M48 0V-20"/><circle cx="48" cy="-27" r="7"/>
+        <circle cx="29" cy="34" r="7"/><circle cx="67" cy="34" r="7"/>
+        <path d="M31 56c10 9 24 9 34 0"/><path d="M-18 34h-16M114 34h16"/>
+        <path d="M8 96c0 10 8 16 18 16M88 112c10 0 18-6 18-16" opacity=".7"/>
+      </g>
+      <text x="-20" y="640" transform="rotate(-90 -20 640)" font-family="Arial Black, Arial, sans-serif" font-size="150" font-weight="900" fill="none" stroke="#211d17" stroke-width="2.6" opacity=".8">AI</text>
+      <g transform="translate(1250 70) rotate(8)">
+        <path d="M0 24L92 0 58 66 40 38Z"/><path d="M40 38L92 0"/>
+      </g>
+      <path d="M1100 190c42-30 72-52 118-78 14-10 22-22 26-36" stroke-dasharray="5 10"/>
+      <g transform="translate(1310 380)">
+        <path d="M28 78c-26-24-24-64 8-76 34-12 68 12 64 44-2 16-12 24-20 32v18H42V78z"/>
+        <path d="M46 132h28M50 146h20M54 160h12"/>
+        <circle cx="68" cy="46" r="16"/>
+        <path d="M68 12V2M36 20l-8-8M100 20l8-8M22 46H10M126 46h-12"/>
+      </g>
+      <g transform="translate(1260 740) rotate(35)">
+        <path d="M40 112C18 86 20 46 48 14c28 26 36 66 18 98z"/>
+        <circle cx="50" cy="58" r="10"/>
+        <path d="M30 92c-16 2-24 12-28 26 12 2 24 0 34-8M62 92c16 2 24 12 28 26-12 2-24 0-34-8"/>
+        <path d="M40 118c0 18 6 30 16 40 8-12 10-26 8-40" opacity=".8"/>
+      </g>
+      <path d="M1338 96l8 22 22 8-22 8-8 22-8-22-22-8 22-8z"/>
+      <path d="M1130 64l5 14 14 5-14 5-5 14-5-14-14-5 14-5z"/>
+      <path d="M198 690l6 16 16 6-16 6-6 16-6-16-16-6 16-6z"/>
+      <path d="M1240 890l4 12 12 4-12 4-4 12-4-12-12-4 12-4z"/>
+      <path d="M34 860c70 26 140 10 214-22" stroke-dasharray="10 12"/>
+      <path d="M226 824l24 12-18 20"/>
+      <text x="1188" y="680" transform="rotate(-7 1188 680)" font-family="'Ma Shan Zheng',cursive" font-size="30" fill="#211d17" stroke="none" opacity=".8">stay curious</text>
+      <path d="M272 330h24M284 318v24M1150 322h20M1160 312v20M192 112h20M202 102v20M1200 870h18M1209 861v18"/>
+      <path d="M70 470c40 4 68 38 62 78-6 44-48 70-92 58-36-10-52-50-36-82 14-28 46-40 74-28 20 10 28 34 18 54-8 16-28 22-42 12" opacity=".55"/>
+    </g>
+  </svg>
+
+  <!-- 顶部细条 -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__left">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span id="topUpdateText">每日 07:30 更新</span>
+        <span class="topbar__archived"><span class="topbar__sep" aria-hidden="true">/</span> 已归档 <b id="issueCountTop">4</b> 期</span>
+      </div>
+      <div class="topbar__center" id="topbarDate">2026.12.27 星期日</div>
+      <div class="topbar__right">
+        <span class="topbar__hint">只保存在本机</span>
+        <button class="history-btn" id="historyBtn" type="button" aria-haspopup="dialog" aria-controls="historyDrawer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4.5h11a1.5 1.5 0 0 1 1.5 1.5v14l-7-4-7 4V6a1.5 1.5 0 0 1 1.5-1.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <span>我的阅读记录</span>
+          <span class="count-badge" id="historyCount">0</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 报头 -->
+  <header class="masthead">
+    <div class="container masthead__inner">
+      <div class="masthead__side masthead__side--left" aria-hidden="true">
+        <svg class="sun-doodle" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+          <circle cx="48" cy="48" r="19" fill="#f4c95d"/>
+          <path d="M48 12V4M48 92v-8M12 48H4M92 48h-8M23 23l-6-6M79 79l-6-6M73 23l6-6M17 79l6-6"/>
+          <path d="M40 49c2 2 4 2 6 0M52 49c2 2 4 2 6 0M40 56c5 4 12 4 17 0"/>
+        </svg>
+        <p class="hand-note">每天 07:30<br>准时出刊</p>
+        <p class="mono-note">EST. 2026 · 每日一刊</p>
+      </div>
+
+      <a class="logo" href="#/" aria-label="AI 速写，回到最新一期">
+        <span class="logo__text">AI 速写</span>
+        <span class="logo__stamp" aria-hidden="true">日报</span>
+        <span class="logo__en"><i aria-hidden="true"></i>DAILY AI SKETCH<i aria-hidden="true"></i></span>
+      </a>
+
+      <div class="masthead__side masthead__side--right">
+        <p class="masthead__tagline">把 AI 圈的大事，<br><span class="marker">画</span>给你看。</p>
+        <p class="masthead__meta">第 <b id="mastheadIssueNo">012</b> 期 · <span id="mastheadDate">2026.12.27</span> <span id="mastheadWeekday">星期日</span></p>
+      </div>
+    </div>
+  </header>
+
+  <!-- 往期报纸 -->
+  <nav class="issue-rail" aria-label="往期报纸">
+    <div class="container issue-rail__inner">
+      <div class="issue-rail__label">
+        <svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 18c10-12 22-12 32-5m0 0-9-1m9 1-3 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>往期报纸</span>
+        <em>ARCHIVE</em>
+      </div>
+      <div class="issue-rail__tabs" id="issueRail" role="tablist" aria-label="选择期数"></div>
+      <div class="issue-rail__live"><span class="live-dot" aria-hidden="true"></span> 每日自动归档</div>
+    </div>
+  </nav>
+
+  <!-- 主体：左侧资讯 + 右侧速览 -->
+  <div class="layout container">
+    <main class="content" id="mainContent" tabindex="-1"></main>
+    <aside class="sidebar" id="sidebar" aria-label="今日速览"></aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <span class="site-footer__logo">AI 速写</span>
+        <span class="site-footer__en">DAILY AI SKETCH</span>
+      </div>
+      <p class="site-footer__note">资讯依据公开报道与厂商发布整理，仅供信息参考。点开任意一条，可以查看要点、背景与原文链接。</p>
+      <p class="site-footer__meta">最近更新 <span id="footUpdated">—</span> · <a href="#/">回到最新一期 ↑</a></p>
+    </div>
+  </footer>
+
+  <a class="mobile-gist" href="#glance" aria-label="跳到今日速览">速览 ↓</a>
+
+  <!-- 详情阅读层 -->
+  <div class="reader" id="reader" hidden>
+    <div class="reader__scrim" data-close-reader></div>
+    <article class="reader__sheet" id="readerSheet" role="dialog" aria-modal="true" aria-labelledby="readerTitle" tabindex="-1">
+      <div class="reader__progress" aria-hidden="true"><i id="readerProgress"></i></div>
+      <header class="reader__bar">
+        <button class="reader__back" type="button" data-close-reader><span aria-hidden="true">←</span> 合上报纸</button>
+        <span class="reader__bar-meta" id="readerBarMeta"></span>
+        <div class="reader__bar-actions">
+          <button class="chip-btn" id="copyLinkBtn" type="button">复制链接</button>
+          <button class="icon-close" type="button" data-close-reader aria-label="关闭详情">×</button>
+        </div>
+      </header>
+      <div class="reader__body" id="readerBody"></div>
+    </article>
+  </div>
+
+  <!-- 阅读记录抽屉 -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="history-drawer" id="historyDrawer" role="dialog" aria-modal="true" aria-labelledby="historyTitle" aria-hidden="true">
+    <header class="history-drawer__head">
+      <div>
+        <p class="eyebrow">READING LOG</p>
+        <h2 id="historyTitle">我的阅读记录</h2>
+        <p class="history-drawer__sub">点开过的资讯会留在这里，只保存在当前浏览器。</p>
+      </div>
+      <button class="icon-close" id="historyDrawerClose" type="button" aria-label="关闭阅读记录">×</button>
+    </header>
+    <div class="history-drawer__body" id="historyList"></div>
+    <footer class="history-drawer__foot" id="historyFoot">
+      <span id="historyCountLabel">共 0 条</span>
+      <button class="text-danger" id="historyClearBtn" type="button">清空全部记录</button>
+    </footer>
+  </aside>
+
+  <!-- 清空确认 -->
+  <dialog class="paper-dialog" id="confirmDialog" aria-labelledby="confirmTitle">
+    <div class="paper-dialog__tape" aria-hidden="true"></div>
+    <h2 id="confirmTitle">清空全部阅读记录？</h2>
+    <p>清空后，所有已读标记和阅读进度也会一起消失。确认后的一小段时间内，你还可以在底部提示条里撤销。</p>
+    <div class="paper-dialog__actions">
+      <button class="btn btn--ghost" id="confirmCancel" type="button">再想想</button>
+      <button class="btn btn--ink" id="confirmClear" type="button">清空记录</button>
+    </div>
+  </dialog>
+
+  <!-- 提示条 -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span id="toastText"></span>
+    <button type="button" id="toastAction" hidden>撤销</button>
+  </div>
+
+  <noscript>
+    <div class="noscript">这个网站需要开启 JavaScript 才能查看每日资讯和阅读记录。</div>
+  </noscript>
+
+  <script src="data/news-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
