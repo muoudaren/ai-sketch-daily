@@ -3,6 +3,9 @@
 一个手绘日报风格的 AI 每日资讯站点：每天把 AI 圈的新模型、新政策与行业大事画成一张"报纸"。
 纯静态页面（无需构建、无框架），既可以双击 `index.html` 直接打开，也可以用自带的 Node 服务托管并**每天 07:30 自动抓取新一期**。
 
+**线上地址（GitHub Pages）**：https://muoudaren.github.io/ai-sketch-daily/
+**代码仓库**：https://github.com/muoudaren/ai-sketch-daily
+
 ---
 
 ## 一、页面能做什么
@@ -117,7 +120,7 @@ LLM_API_KEY=sk-... LLM_BASE_URL=https://api.openai.com/v1 LLM_MODEL=gpt-4o-mini 
 │   ├── news.json           # 唯一数据源：精编期 + 自动生成的期
 │   ├── news-data.js        # 由 news.json 生成，页面直接加载
 │   └── translation-cache.json  # 免费机器翻译的本地缓存（自动生成）
-├── assets/fonts/           # 本地字体（Noto Serif SC Black / ZCOOL XiaoWei / Ma Shan Zheng / Long Cang）
+├── assets/fonts/           # 本地字体（Noto Serif SC Black / ZCOOL XiaoWei / Ma Shan Zheng / Long Cang）；.woff2 为按常用字集（GB2312）裁剪的网页子集，浏览器优先加载，.ttf 为完整回退
 ├── scripts/
 │   ├── refresh.mjs         # 抓取 + 筛选 + 摘要 + 写回
 │   ├── data-io.mjs         # news.json ↔ news-data.js
